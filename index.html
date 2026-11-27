@@ -1,122 +1,138 @@
-
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="My personal online resume showcasing my skills, projects, and contact information.">
-        <meta name="keywords" content="web development, front-end, portfolio, developer, skills, projects, resume">
-        <meta name="author" content="Mihai Ardelean">
-        <meta property="og:title" content="Mihai's Online Resume">
-        <meta property="og:description" content="A showcase of my web development skills and projects.">
-        <meta property="og:image" content="URL_to_image.jpg">
-        <meta property="og:url" content="https://mihai3001dev.github.io/online-resume/">
-        <title>Mihai's Online Resume</title>
-        <link rel="stylesheet" href="styles.css">
-        <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
-
-
-    </head>
-    
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mihai Ardelean – Frontend Developer</title>
+  <meta name="description" content="Frontend developer working with JavaScript and React. Projects, skills and contact details.">
+  <meta name="author" content="Mihai Ardelean">
+  <meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1424" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mihai Ardelean – Frontend Developer">
+  <meta property="og:description" content="Frontend developer working with JavaScript and React. See my projects and get in touch.">
+  <meta property="og:url" content="https://mihai3001dev.github.io/online-resume/">
+  <meta property="og:image" content="https://mihai3001dev.github.io/online-resume/mihai.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231a4fd1'/%3E%3Ctext x='50' y='66' font-size='48' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EMA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
 <body>
-    <!-- Header -->
-    <header>
-        <div class="header-container">
-            <img src="./mihai.jpg" alt="My Photo" class="profilePhoto">
-            <h1>Ardelean Mihai Ionut</h1>
-            <p>Web Developer</p>
-        </div>
-    </header>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- About Me Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p>I care about performance,clean code and delivery of a smooth user experience.</p>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top">Mihai Ardelean</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <img class="photo" src="./mihai.jpg" alt="Portrait of Mihai Ardelean" width="128" height="128">
+      <div>
+        <h1>Mihai Ardelean</h1>
+        <p class="role">Frontend developer</p>
+        <p class="lead">I build fast, accessible interfaces with JavaScript and React, and I am looking for my first junior frontend role.</p>
+        <p class="actions">
+          <a class="btn primary" href="mailto:mihai.ardelean1992@gmail.com">Email me</a>
+          <a class="btn" href="https://github.com/Mihai3001dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <!-- CV: put your file in this folder and uncomment
+          <a class="btn" href="./Mihai-Ardelean-CV.pdf">Download CV</a> -->
+        </p>
+      </div>
     </section>
 
-<!-- Skills Section -->
-<section id="skills">
-    <h2>Skills</h2>
-    <ul class="skillsList">
-        <li> HTML, CSS, JavaScript</li>
-        <li> React.js, Express.js, jQuery, Node.js ,Bootstrap, Tailwind</li>  <li>Responsive Web Design</li>
-        <li>GitLab CI/CD</li>
-        <li>Git</li>
-    
-    </ul>
-</section>
-
-
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="project" data-aos="fade-up">
-            <h3>Crypto Portfolio Tracker </h3>
-            <p>
-                <li>Tracks Bitcoin (BTC), Ethereum (ETH), and Solana (SOL)</li>
-                <li>Real-time price data fetched from the CoinGecko API</li>
-                <li>Responsive interface with modern visual effects (glow, blur, dark mode)</li>
-                <li>Interactive charts built with Recharts</li>
-                <li>Built with React, Axios, and modern web development best practices
-
-                </li>
-             
-            </p>
-            <a href="https://github.com/Mihai3001dev/Crypto-Portfolio" target="_blank">View Project</a>
-        </div>
-        <div class="project" data-aos="fade-up">
-            <h3>Recipe Finder-Web Page</h3>
-            <p>
-                <li>The site allows users to search for recipes based on specific ingredients.</li>
-                <li>The website is built using pure HTML, CSS, and Vanilla JavaScript, without relying on external frameworks.</li>
-                <li>The interface is clean and intuitive, making it easy to navigate and interact with the search functions.</li>
-            </p>
-            <a href="https://mihai3001dev.github.io/CSS-HTML-Vanilla-Js-Recipe-finder-Web-Page/" target="_blank">View Project</a>
-        </div>
-        <div class="project" data-aos="fade-up">
-            <h3>Musical Quizz-Interactive Web Page</h3>
-            <p>
-                <li>This webpage features an interactive quiz that recommends a YouTube playlist based on the user's mood and music preferences.</li>
-                <li>Web requests to YouTube API - The application dynamically fetches playlist recommendations.</li>
-                <li>User responses are stored, and at the end, a YouTube search is performed to find a suitable playlist.</li>
-                <li>Smooth transitions and an Escape key option to close the quiz modal for a better user experience.</li>
-             
-            </p>
-            <a href="https://github.com/Mihai3001dev/musical-quiz" target="_blank">View Project</a>
-        </div>
-        
+    <section class="wrap" id="about">
+      <h2>About</h2>
+      <p>I care about performance, clean code and a smooth experience for the person using the page. I recently completed a frontend course and have built several projects on my own, from a crypto portfolio tracker with live data to a recipe search written in plain JavaScript.</p>
     </section>
 
-   <!-- Contact Section -->
-<section id="contact">
-    <h2>Contact</h2>
-    
-        <a href="mailto:mihai.ardelean1992@gmail.com" class="email-icon" target="_blank">
-            <svg data-name="1-Email" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M29 4H3a3 3 0 0 0-3 3v18a3 3 0 0 0 3 3h26a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-.72 2L16 14.77 3.72 6zM30 25a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.23l13.42 9.58a1 1 0 0 0 1.16 0L30 7.23z"/></svg>
-            Mihai Ardelean
-        </a>
-    </p>
-  
-        <a href="https://www.linkedin.com/in/mihai-ardelean-701568328/" class="linkedin-icon" target="_blank">
-            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 48 48">
-                <path fill="#0288D1" d="M42,37c0,2.762-2.238,5-5,5H11c-2.761,0-5-2.238-5-5V11c0-2.762,2.239-5,5-5h26c2.762,0,5,2.238,5,5V37z"></path><path fill="#FFF" d="M12 19H17V36H12zM14.485 17h-.028C12.965 17 12 15.888 12 14.499 12 13.08 12.995 12 14.514 12c1.521 0 2.458 1.08 2.486 2.499C17 15.887 16.035 17 14.485 17zM36 36h-5v-9.099c0-2.198-1.225-3.698-3.192-3.698-1.501 0-2.313 1.012-2.707 1.99C24.957 25.543 25 26.511 25 27v9h-5V19h5v2.616C25.721 20.5 26.85 19 29.738 19c3.578 0 6.261 2.25 6.261 7.274L36 36 36 36z"></path>
-                </svg>
-            LinkedIn Profile
-        </a>
-  
-</section>
+    <section class="wrap" id="skills">
+      <h2>Skills</h2>
+      <h3>Core</h3>
+      <ul class="tags">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Git</li><li>Responsive design</li>
+      </ul>
+      <h3>Also used</h3>
+      <!-- Keep only what you can explain in an interview -->
+      <ul class="tags">
+        <li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>Tailwind</li><li>Bootstrap</li><li>jQuery</li><li>GitLab CI/CD</li>
+      </ul>
+    </section>
 
+    <section class="wrap" id="projects">
+      <h2>Projects</h2>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2025 Ardelean Mihai Ionut</p>
-    </footer>
+      <article class="project">
+        <h3>Crypto Portfolio</h3>
+        <div>
+          <p>Follow Bitcoin, Ethereum and Solana. Shows current prices from the CoinGecko API, a 7-day price chart, and keeps your holdings and theme saved in the browser.</p>
+          <ul class="tags"><li>React</li><li>Axios</li><li>Recharts</li><li>CoinGecko API</li></ul>
+          <p class="links">
+            <!-- When deployed: <a href="LIVE_URL" target="_blank" rel="noopener noreferrer" aria-label="Crypto Portfolio live demo">Live demo</a> -->
+            <a href="https://github.com/Mihai3001dev/Crypto-Portfolio" target="_blank" rel="noopener noreferrer" aria-label="Crypto Portfolio source code on GitHub">Code</a>
+          </p>
+        </div>
+      </article>
 
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-<script>
-  AOS.init();
-</script>
+      <article class="project">
+        <h3>Recipe Finder</h3>
+        <div>
+          <p>Type the ingredients you have and get matching recipes. Built with plain HTML, CSS and JavaScript, with a recipe dialog, keyboard shortcuts and a responsive menu.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <p class="links">
+            <a href="https://mihai3001dev.github.io/CSS-HTML-Vanilla-Js-Recipe-finder-Web-Page/" target="_blank" rel="noopener noreferrer" aria-label="Recipe Finder live demo">Live demo</a>
+            <a href="https://github.com/Mihai3001dev/CSS-HTML-Vanilla-Js-Recipe-finder-Web-Page" target="_blank" rel="noopener noreferrer" aria-label="Recipe Finder source code on GitHub">Code</a>
+          </p>
+        </div>
+      </article>
 
+      <article class="project">
+        <h3>Music Quiz</h3>
+        <div>
+          <p>Answer two questions about your mood and favourite genre and get a YouTube playlist to match, with animated transitions between steps.</p>
+          <ul class="tags"><li>JavaScript</li><li>YouTube API</li><li>Node.js</li></ul>
+          <p class="links">
+            <!-- When deployed: <a href="LIVE_URL" target="_blank" rel="noopener noreferrer" aria-label="Music Quiz live demo">Live demo</a> -->
+            <a href="https://github.com/Mihai3001dev/musical-quiz" target="_blank" rel="noopener noreferrer" aria-label="Music Quiz source code on GitHub">Code</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Education: uncomment and fill in
+    <section class="wrap" id="education">
+      <h2>Education</h2>
+      <p>Frontend development course, PROVIDER NAME, YEAR.</p>
+    </section>
+    -->
+
+    <section class="wrap" id="contact">
+      <h2>Contact</h2>
+      <p>Open to junior frontend roles. The quickest way to reach me is email.</p>
+      <ul class="contact">
+        <li><a href="mailto:mihai.ardelean1992@gmail.com">mihai.ardelean1992@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/mihai-ardelean-701568328/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/Mihai3001dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Mihai Ardelean</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
